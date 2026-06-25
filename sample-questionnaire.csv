@@ -1,0 +1,11 @@
+id,question
+Q1,Is customer data encrypted at rest and in transit? Please specify the algorithms.
+Q2,Do you hold a SOC 2 Type II report?
+Q3,Do you support SAML-based single sign-on and SCIM provisioning?
+Q4,Where is customer data stored and can we choose an EU region?
+Q5,What is your incident response and breach notification timeline?
+Q6,Are you FedRAMP authorized?
+Q7,Do you offer an on-premises or self-hosted deployment option?
+Q8,Describe your vulnerability management and penetration testing program.
+Q9,How long are audit logs retained and can we export them?
+Q10,Do you sign a HIPAA Business Associate Agreement?

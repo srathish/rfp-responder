@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+answers.md
+answers.csv
+.DS_Store
